@@ -1,0 +1,74 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env.*
+
+# =========================
+# Data (NÃO versionar dados)
+# =========================
+data/
+*.csv
+*.json
+*.parquet
+
+# =========================
+# Config / Secrets
+# =========================
+config/
+*.env
+.env
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Airflow
+# =========================
+airflow.db
+airflow-webserver.pid
+airflow-scheduler.pid
+
+# =========================
+# Docker
+# =========================
+docker-compose.override.yml
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Jupyter (se usar)
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Build / cache
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.bak
